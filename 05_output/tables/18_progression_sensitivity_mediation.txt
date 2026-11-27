@@ -1,0 +1,21 @@
+narrative 73 672.0 143.5 276.3 14
+didactic 74 668.0 210.7 190.2 0
+{'story': 84, 'lessons': 60, 'not sure': 3} {'didactic': {'lessons': 52, 'not sure': 3, 'story': 19}, 'narrative': {'lessons': 8, 'not sure': 0, 'story': 65}}
+all participants FA {'nN': 73, 'nD': 74, 'diff': 0.19, 'lo': -0.124, 'hi': 0.505, 't': 1.2, 'df': 145.0, 'p': 0.2337, 'tost_p': 0.0951, 'g': 0.2} 
+all participants comprehension {'nN': 73, 'nD': 74, 'diff': -0.517, 'lo': -0.812, 'hi': -0.223, 't': -3.47, 'df': 141.6, 'p': 0.0007, 'tost_p': 0.784, 'g': -0.57} 
+story label ['story']
+(13) without Didactic participants who chose story FA {'nN': 73, 'nD': 55, 'diff': 0.249, 'lo': -0.109, 'hi': 0.607, 't': 1.38, 'df': 111.0, 'p': 0.1715, 'tost_p': 0.2026, 'g': 0.25} 
+(13) without Didactic participants who chose story comprehension {'nN': 73, 'nD': 55, 'diff': -0.597, 'lo': -0.886, 'hi': -0.307, 't': -4.08, 'df': 125.7, 'p': 0.0001, 'tost_p': 0.9094, 'g': -0.69} {'mw_p': 0.0002}
+(13) only participants whose check matched FA {'nN': 65, 'nD': 52, 'diff': 0.253, 'lo': -0.124, 'hi': 0.629, 't': 1.33, 'df': 105.2, 'p': 0.1865, 'tost_p': 0.2197, 'g': 0.25} 
+(13) only participants whose check matched comprehension {'nN': 65, 'nD': 52, 'diff': -0.519, 'lo': -0.821, 'hi': -0.218, 't': -3.41, 'df': 114.2, 'p': 0.0009, 'tost_p': 0.7826, 'g': -0.61} {'mw_p': 0.0016}
+Didactic story-choosers FA 3.4 others 3.18 comp 3.0 3.31
+a 0.635 (np.float64(0.433), np.float64(0.84)) b -0.358 (np.float64(-0.604), np.float64(-0.085)) c' -0.29 (np.float64(-0.617), np.float64(0.031)) c -0.517 (np.float64(-0.805), np.float64(-0.231)) ind -0.227 (np.float64(-0.439), np.float64(-0.046)) prop 0.44
+narrative slope -0.414
+didactic slope -0.102
+b se 0.114 p 0.002
+cprime p 0.0747
+interaction b -0.312 p 0.295
+a p 1.3250338160020192e-08
+no pilot ind -0.247 138
+(15) without Narrative participants above 600 tokens/min comprehension {'nN': 59, 'nD': 74, 'diff': -0.314, 'lo': -0.607, 'hi': -0.022, 't': -2.13, 'df': 123.2, 'p': 0.0356, 'tost_p': 0.2822, 'g': -0.37} {'n_excluded': 14, 'excluded_mean': 1.86}
+written: 05_output/tables/18_progression_sensitivity_mediation.csv

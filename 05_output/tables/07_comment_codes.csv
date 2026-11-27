@@ -1,0 +1,13 @@
+"code","label","narrative","didactic","total"
+"POS_GENERAL","Positive overall (useful, good, enjoyable, easy to use, interesting)",4,9,13
+"POS_LEARNING","Learned something / gained insight / eye-opening",3,2,5
+"POS_FIXED_ANSWERS","Liked selecting answers instead of typing",0,1,1
+"NEG_FIXED_ANSWERS","Pre-written reply options felt limiting; wanted to type own replies or questions",4,1,5
+"NEG_AI_STYLE","Wording recognised as AI-generated or generic",2,1,3
+"NEG_STORY_TONE","Story or tone felt childish, patronising, or the story format seemed unnecessary",1,1,2
+"NEG_BASIC","Content basic, already known, or not personal enough",0,3,3
+"NEG_PURPOSE","Doubts about the purpose or concept of the app",0,1,1
+"NEG_UNCLEAR","Session felt confusing",1,0,1
+"TECH","Technical problems (message tempo, server problem, having to redo a part)",1,2,3
+"STUDY_ADMIN","Study administration (stated duration, payment)",0,1,1
+"NONE","No content (no, none, nothing to add, thanks only)",3,4,7

@@ -1,0 +1,52 @@
+P1 records 220; tests 2 [1, 2]
+P1 submitted 164; consent no 1; consent but ineligible phone 2
+P1 duplicate complete submissions dropped 5 (IDs 5)
+P1 unique eligible consenting complete 156
+P2 records 153; submitted unique 149
+App sessions 154 {'narrative': 78, 'didactic': 76}; completed 152; duplicate codes 0
+P2 submitted without P1: 0; P2 code not matching app: 2 [['[PROLIFIC_ID]', '[code]'], ['[PROLIFIC_ID]', '[code]']]
+ANALYSIS SAMPLE 147 {'didactic': 74, 'narrative': 73}
+  pilot 9 {'didactic': 5, 'narrative': 4}
+Part 2 started after app end (LimeSurvey times read as UTC): 145 of 147; gap minutes: {'count': 147.0, 'mean': 1.3, 'std': 2.7, 'min': -7.8, '25%': 0.7, '50%': 0.8, '75%': 1.3, 'max': 23.7}
+Prolific completed submissions 154: {'included': 147, 'Part 1 not submitted': 2, 'completion code does not match an app record': 2, 'Part 2 missing or not submitted': 2, 'no Part 1 or Part 2 record': 1}
+Randomised but not analysed 7 {'narrative': 5, 'didactic': 2}
+Reliability (omega, alpha): [('FA', np.float64(0.81), np.float64(0.807)), ('PP', np.float64(0.916), np.float64(0.911)), ('TS', np.float64(0.861), np.float64(0.848)), ('ENJ', np.float64(0.949), np.float64(0.945)), ('INT', np.float64(0.978), np.float64(0.978)), ('ATI', np.float64(0.912), np.float64(0.901))]
+  outcome  n_n    M_n   SD_n  n_d    M_d   SD_d   diff  ci_lo  ci_hi      t       df      p      g   g_lo   g_hi       W  p_mwu
+0      FA   73  3.425  0.964   74  3.234  0.966  0.190 -0.124  0.505  1.196  144.980  0.234  0.196 -0.127  0.518  2990.0  0.260
+1      PP   73  4.909  1.424   74  4.450  1.574  0.458 -0.031  0.947  1.851  143.942  0.066  0.304 -0.020  0.627  3240.0  0.036
+2     ENJ   73  5.553  1.257   74  5.158  1.470  0.395 -0.051  0.841  1.751  142.145  0.082  0.287 -0.037  0.610  3145.0  0.084
+3     INT   73  4.790  1.728   74  4.432  1.811  0.358 -0.220  0.935  1.225  144.839  0.223  0.201 -0.122  0.523  3051.0  0.174
+4      TS   73  4.836  1.340   74  4.534  1.355  0.302 -0.137  0.741  1.358  144.999  0.177  0.223 -0.100  0.545  3076.5  0.145
+TOST FA: 90% CI [-0.073, 0.454], p_lower=0.0001484, p_upper=0.0951, equivalent=False
+Chat entered:
+chat_entered   0   1
+condition           
+didactic      63  11
+narrative     65   8
+chi2=0.498, df=1, p=0.4803, min expected=9.44
+Chat turns (automatic count, PROVISIONAL): narrative sum 11, didactic sum 15, W=2590.5, p=0.4640
+Manipulation check:
+condition  didactic  narrative
+manip                         
+lessons          52          8
+not sure          3          0
+story            19         65
+Comprehension % correct:
+             q1    q2    q3    q4
+condition                        
+didactic   79.7  95.9  52.7  94.6
+narrative  71.2  79.5  28.8  91.8
+Age: {'count': 147.0, 'mean': 34.8, 'std': 10.6, 'min': 18.0, '25%': 28.0, '50%': 33.0, '75%': 39.0, 'max': 75.0}
+Gender: {'Woman': 75, 'Man': 70, 'Non-binary / other': 2}; phone: {'iPhone (iOS)': 86, 'Android': 61}
+ATI mean by condition: {'mean': {'didactic': 4.07, 'narrative': 4.14}, 'std': {'didactic': 0.97, 'narrative': 0.88}}
+App minutes by condition:            count  mean  std  min  25%  50%   75%   max
+condition                                             
+didactic    74.0  11.4  5.2  5.7  8.2  9.7  13.7  36.0
+narrative   73.0  10.6  3.8  4.8  7.9  9.9  12.9  23.6
+P1/P2 minutes median: 13.9 / 1.7
+Story choice protagonist: {'Lily': 49, 'Sam': 24}
+Story choice genre: {'real_life': 21, 'comedy': 19, 'suspense': 17, 'sci_fi': 16}
+Story choice role: {'explorer': 28, 'evidence_checker': 24, 'problem_solver': 21}
+Story choice analogy: {'routines': 20, 'cooking': 18, 'sports': 13, 'machines': 12, 'nature': 10}
+Created chat coding sheet with 26 entries
+Created story coding sheet with 312 chapters; words: {'count': 312.0, 'mean': 167.0, 'std': 11.0, 'min': 134.0, '25%': 159.0, '50%': 168.0, '75%': 176.0, 'max': 201.0}

@@ -1,0 +1,2 @@
+"median_words_narrative","median_words_didactic","median_sec_narrative","median_sec_didactic","wpm_q1_narrative","wpm_q3_narrative","wpm_q1_didactic","wpm_q3_didactic","diff_of_medians","boot_ci95_low","boot_ci95_high","boot_reps","over600_narrative","over600_didactic"
+672,668,143.535,210.724,196.228804963609,478.564307078764,143.42052163477,251.998359134996,86.1194422763331,42.6243650301118,156.753184157669,5000,14,0

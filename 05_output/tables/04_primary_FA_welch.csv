@@ -1,0 +1,2 @@
+"outcome","variable","n_narrative","mean_narrative","sd_narrative","n_didactic","mean_didactic","sd_didactic","mean_diff","diff_ci95_low","diff_ci95_high","welch_t","welch_df","welch_p","hedges_g","g_ci95_low","g_ci95_high","mwu_W","mwu_p"
+"Focused attention (UES-SF FA, 1-5)","FA",73,3.42465753424658,0.964269495737197,74,3.23423423423423,0.966296149633611,0.190423300012341,-0.124294653342885,0.505141253367567,1.19587832345167,144.980491176119,0.233696276003444,0.196248364197795,-0.126521312805581,0.518345061754068,2990,0.260294559117758

@@ -1,0 +1,15 @@
+"choice","option","n","ch1_complete","pct_ch1_complete","mean_n_complete"
+"protagonist","Lily",49,22,44.8979591836735,2.42857142857143
+"protagonist","Sam",24,19,79.1666666666667,2.875
+"genre","comedy",19,7,36.8421052631579,2.42105263157895
+"genre","real_life",21,15,71.4285714285714,2.61904761904762
+"genre","sci_fi",16,11,68.75,2.75
+"genre","suspense",17,8,47.0588235294118,2.52941176470588
+"role","evidence_checker",24,13,54.1666666666667,2.54166666666667
+"role","explorer",28,13,46.4285714285714,2.46428571428571
+"role","problem_solver",21,15,71.4285714285714,2.76190476190476
+"analogy_domain","cooking",18,9,50,2.55555555555556
+"analogy_domain","machines",12,9,75,2.75
+"analogy_domain","nature",10,4,40,2.6
+"analogy_domain","routines",20,11,55,2.45
+"analogy_domain","sports",13,8,61.5384615384615,2.61538461538462

@@ -1,0 +1,5 @@
+analysis,group,n,FA_mean,n_pilot,items_lowest,diff,t,p
+pilot participants,didactic,5,2.07,,,,,
+pilot participants,narrative,4,3.83,,,,,
+lowest answer to at least 14 of 16 items,didactic,2,,1.0,"14, 16",,,
+FA without these participants (Welch),narrative - didactic,145,,,,0.13,0.83,0.409

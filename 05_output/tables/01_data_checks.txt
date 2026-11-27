@@ -1,0 +1,19 @@
+Part 1: 220 records, 164 submitted.
+Part 1 internal test records removed: 2 (response IDs 1, 2).
+Part 1 submitted, consent not given: 1
+Part 1 submitted with consent but no iPhone/Android: 2
+Part 1 duplicate complete submissions dropped (later ones): 5 (5 Prolific IDs).
+Part 1 eligible, consenting, complete, unique Prolific IDs: 156
+Part 2: 153 records, 149 submitted.
+Part 2 duplicate complete submissions dropped: 0
+App: 154 sessions (78 narrative, 76 didactic), 152 completed.
+App: completion codes shown to more than one session: 0
+Analysis sample (Part 1 + app + Part 2, exact code match): 147 (73 narrative, 74 didactic).
+Plausibility: Part 2 started after the app session ended for 145 of 147 participants. (LimeSurvey time stamps are assumed to be UTC.)
+Prolific submissions with status approved/rejected: 154
+  completion code does not match an app record: 2
+  included: 147
+  no Part 1 or Part 2 record: 1
+  Part 1 not submitted: 2
+  Part 2 missing or not submitted: 2
+Randomised in the app but not analysed: 7 (5 narrative, 2 didactic).

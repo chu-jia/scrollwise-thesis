@@ -1,0 +1,11 @@
+POST HOC, exploratory (points 3 and 4 of the e-mail of 10 Nov 2026).
+
+A. Continuity across a participant's chapters (292 chapters, 73 participants; names removed)
+  all-MiniLM-L6-v2: same participant 0.683, different participants 0.649 (same choices and protagonist: 0.676); difference +0.034, permutation p = 0.0001
+  bge-small-en-v1.5: same participant 0.842, different participants 0.818 (same choices and protagonist: 0.842); difference +0.024, permutation p = 0.0001
+
+B. Text features (stories: mean, SD; didactic lesson of the same chapter). Flesch is approximate.
+  ch1: words 171.56 (11.23) vs 167.00; words_per_sentence 20.47 (2.23) vs 15.18; flesch_reading_ease 58.70 (5.87) vs 77.44; mattr50 0.85 (0.02) vs 0.79
+  ch2: words 172.75 (10.82) vs 159.00; words_per_sentence 21.89 (2.55) vs 15.90; flesch_reading_ease 57.62 (5.51) vs 60.87; mattr50 0.83 (0.02) vs 0.80
+  ch3: words 162.19 (11.80) vs 149.00; words_per_sentence 19.92 (2.34) vs 12.42; flesch_reading_ease 63.93 (4.38) vs 83.51; mattr50 0.84 (0.02) vs 0.82
+  ch4: words 167.40 (9.86) vs 181.00; words_per_sentence 24.37 (2.81) vs 18.10; flesch_reading_ease 51.39 (5.05) vs 70.68; mattr50 0.85 (0.02) vs 0.82

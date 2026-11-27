@@ -1,0 +1,4 @@
+dimension,n,human_correct,human_accuracy,human_kappa,qwen_correct,qwen_accuracy,qwen_kappa,human_qwen_agreement,human_qwen_kappa,majority_baseline,chance
+genre,38,11,0.289,0.071,16,0.421,0.202,0.395,0.073,0.316,0.25
+role,38,13,0.342,0.04,10,0.263,-0.019,0.447,0.122,0.421,0.333
+analogy,37,31,0.838,0.781,31,0.838,0.789,0.73,0.642,0.297,0.2

@@ -1,0 +1,67 @@
+POST HOC (not preregistered)
+comprehension Q1: 52/73 vs 59/74; diff -8.5 pp [-22.1, 5.4]; chi-square p = .231 (chi2 = 1.43, Fisher p = .255)
+comprehension Q2: 58/73 vs 71/74; diff -16.5 pp [-27.4, -6.0]; chi-square p = .002 (chi2 = 9.30, Fisher p = .002)
+comprehension Q3: 21/73 vs 39/74; diff -23.9 pp [-38.2, -8.1]; chi-square p = .003 (chi2 = 8.72, Fisher p = .004)
+comprehension Q4: 67/73 vs 70/74; diff -2.8 pp [-12.0, 6.0]; Fisher p = .533 (chi2 = 0.46, Fisher p = .533)
+Correct answers: M 2.71 vs 3.23; W = 1847, p = < .001, r_rb = -0.32
+Words: median 672 vs 668; seconds: 143.5 vs 210.7
+WPM: median 276.3 vs 190.2; W = 4004, p = < .001, r_rb = 0.48
+WPM IQR N [196.2, 478.6], D [143.4, 252.0]; diff of medians 86.1 bootstrap 95% CI [42.6, 156.8]; >600 wpm: 14 vs 0
+Spearman wpm vs correct, all: rho = -0.22, p = .007
+Spearman wpm vs correct, narrative: rho = -0.22, p = .057
+Spearman wpm vs correct, didactic: rho = -0.07, p = .527
+Video: 16 vs 26; diff -13.2 pp [-27.1, 1.4]; chi2 = 3.15, p = .076
+Without pilot: n = 69/69, diff = 0.08 [-0.24, 0.40], t(135.7) = 0.51, p = .612, g = 0.09
+Holm: comprehension Q1: p = .231, p_holm = .462
+Holm: comprehension Q2: p = .002, p_holm = .011
+Holm: comprehension Q3: p = .003, p_holm = .013
+Holm: comprehension Q4: p = .533, p_holm = .533
+Holm: number of correct answers (0-4): p = < .001, p_holm = .002
+Holm: words per minute (4 texts): p = < .001, p_holm = < .001
+Holm: clicked the optional video link: p = .076, p_holm = .228
+Pooled SD of FA = 0.965
+Power: SESOI 0.4 points with observed pooled SD: d = 0.414, power with 73/74 = 0.704, n per group for 80% = 93
+Power: SESOI 0.4 points with planned SD 0.8: d = 0.500, power with 73/74 = 0.853, n per group for 80% = 64
+Power: d = 0.2: d = 0.200, power with 73/74 = 0.226, n per group for 80% = 394
+Ch1 element A: 72/73 (unresolved 0)
+Ch1 element B: 69/73 (unresolved 0)
+Ch1 element C: 73/73 (unresolved 0)
+Ch1 element D: 43/73 (unresolved 0)
+Ch1 element E: 72/73 (unresolved 0)
+Ch2 element A: 73/73 (unresolved 0)
+Ch2 element B: 73/73 (unresolved 0)
+Ch2 element C: 70/73 (unresolved 0)
+Ch2 element D: 73/73 (unresolved 0)
+Ch3 element A: 73/73 (unresolved 0)
+Ch3 element B: 73/73 (unresolved 0)
+Ch3 element C: 73/73 (unresolved 0)
+Ch3 element D: 73/73 (unresolved 0)
+Ch4 element A: 72/73 (unresolved 0)
+Ch4 element B: 73/73 (unresolved 0)
+Ch4 element C: 73/73 (unresolved 0)
+Ch4 element D: 4/73 (unresolved 0)
+Ch1 element A: 77/78 (unresolved 0)
+Ch1 element B: 74/78 (unresolved 0)
+Ch1 element C: 78/78 (unresolved 0)
+Ch1 element D: 45/78 (unresolved 0)
+Ch1 element E: 77/78 (unresolved 0)
+Ch2 element A: 78/78 (unresolved 0)
+Ch2 element B: 78/78 (unresolved 0)
+Ch2 element C: 74/78 (unresolved 0)
+Ch2 element D: 78/78 (unresolved 0)
+Ch3 element A: 78/78 (unresolved 0)
+Ch3 element B: 78/78 (unresolved 0)
+Ch3 element C: 78/78 (unresolved 0)
+Ch3 element D: 78/78 (unresolved 0)
+Ch4 element A: 77/78 (unresolved 0)
+Ch4 element B: 78/78 (unresolved 0)
+Ch4 element C: 78/78 (unresolved 0)
+Ch4 element D: 5/78 (unresolved 0)
+Ch1 key content complete: 29/41 correct
+Ch1 key content incomplete: 23/32 correct
+Ch2 key content complete: 55/70 correct
+Ch2 key content incomplete: 3/3 correct
+Ch3 key content complete: 21/73 correct
+Ch3 key content incomplete: 0/0 correct
+Ch4 key content complete: 4/4 correct
+Ch4 key content incomplete: 63/69 correct

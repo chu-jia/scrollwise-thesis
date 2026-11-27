@@ -1,0 +1,49 @@
+sample,model,chapter,comparison,n,mean,sd,p05,median,p95,min,max
+analysis sample (292),all-MiniLM-L6-v2,1,stories within chapter (pairs),2628,0.8247455,0.0529259,0.73363364,0.82922626,0.9000292,0.58145136,0.9391869
+analysis sample (292),all-MiniLM-L6-v2,1,stories vs stories of other chapters (reference),15987,0.6585773,0.08017271,0.525559,0.659555,0.787108,0.3809176,0.8740008
+analysis sample (292),all-MiniLM-L6-v2,1,stories vs didactic lesson of the same chapter,73,0.53138435,0.044197544,0.46138376,0.53487605,0.60114247,0.4101026,0.65189457
+analysis sample (292),all-MiniLM-L6-v2,2,stories within chapter (pairs),2628,0.81948125,0.048817355,0.73016256,0.82405883,0.891234,0.6095331,0.9337969
+analysis sample (292),all-MiniLM-L6-v2,2,stories vs stories of other chapters (reference),15987,0.6114394,0.064444825,0.5026977,0.6117319,0.71597993,0.3809176,0.83174
+analysis sample (292),all-MiniLM-L6-v2,2,stories vs didactic lesson of the same chapter,73,0.607244,0.052008707,0.5246165,0.61326927,0.68828833,0.45882362,0.7162851
+analysis sample (292),all-MiniLM-L6-v2,3,stories within chapter (pairs),2628,0.8311758,0.051902063,0.74378437,0.8327261,0.9077692,0.6149256,0.9409522
+analysis sample (292),all-MiniLM-L6-v2,3,stories vs stories of other chapters (reference),15987,0.6596308,0.055682983,0.56417525,0.6620885,0.74671,0.42038047,0.83287835
+analysis sample (292),all-MiniLM-L6-v2,3,stories vs didactic lesson of the same chapter,73,0.5768803,0.034112174,0.5263811,0.57805777,0.6304483,0.48492074,0.6509012
+analysis sample (292),all-MiniLM-L6-v2,4,stories within chapter (pairs),2628,0.8473101,0.0488882,0.7622079,0.8524914,0.91588855,0.61989933,0.9594642
+analysis sample (292),all-MiniLM-L6-v2,4,stories vs stories of other chapters (reference),15987,0.6684551,0.07724585,0.53537333,0.67248905,0.7881488,0.40301493,0.8740008
+analysis sample (292),all-MiniLM-L6-v2,4,stories vs didactic lesson of the same chapter,73,0.5202486,0.03642395,0.4666676,0.5200199,0.56837577,0.42319387,0.5975208
+all 312,all-MiniLM-L6-v2,1,stories within chapter (pairs),3003,0.82480234,0.051948328,0.7354133,0.82930285,0.89850146,0.58145136,0.9391869
+all 312,all-MiniLM-L6-v2,1,stories vs stories of other chapters (reference),18252,0.6580535,0.07926968,0.52635,0.6590738,0.785146,0.3809176,0.8740008
+all 312,all-MiniLM-L6-v2,1,stories vs didactic lesson of the same chapter,78,0.53351885,0.045999568,0.46402362,0.53632146,0.61453176,0.4101026,0.65189457
+all 312,all-MiniLM-L6-v2,2,stories within chapter (pairs),3003,0.8216384,0.048518747,0.7329536,0.8263561,0.8927956,0.6095331,0.9337969
+all 312,all-MiniLM-L6-v2,2,stories vs stories of other chapters (reference),18252,0.61229205,0.06444905,0.50467557,0.61217237,0.7177378,0.3809176,0.83174
+all 312,all-MiniLM-L6-v2,2,stories vs didactic lesson of the same chapter,78,0.6084839,0.050771948,0.5278146,0.6140672,0.68551093,0.45882362,0.7162851
+all 312,all-MiniLM-L6-v2,3,stories within chapter (pairs),3003,0.83276296,0.05130538,0.74676603,0.83470505,0.9079406,0.6149256,0.9409522
+all 312,all-MiniLM-L6-v2,3,stories vs stories of other chapters (reference),18252,0.6602714,0.055008017,0.5665784,0.66251224,0.7462265,0.42038047,0.83287835
+all 312,all-MiniLM-L6-v2,3,stories vs didactic lesson of the same chapter,78,0.5764303,0.03348278,0.52676415,0.577742,0.63024396,0.48492074,0.6509012
+all 312,all-MiniLM-L6-v2,4,stories within chapter (pairs),3003,0.84727913,0.048403833,0.7624343,0.85190165,0.91603416,0.61989933,0.9594642
+all 312,all-MiniLM-L6-v2,4,stories vs stories of other chapters (reference),18252,0.6680119,0.0763088,0.53634995,0.67216516,0.78649664,0.40301493,0.8740008
+all 312,all-MiniLM-L6-v2,4,stories vs didactic lesson of the same chapter,78,0.5213395,0.03591481,0.46875122,0.52174324,0.5676754,0.42319387,0.5975208
+analysis sample (292),bge-small-en-v1.5,1,stories within chapter (pairs),2628,0.9060484,0.030622983,0.85196596,0.9093368,0.94903815,0.8016931,0.97244906
+analysis sample (292),bge-small-en-v1.5,1,stories vs stories of other chapters (reference),15987,0.82821566,0.040337138,0.7592659,0.8298068,0.8931957,0.6646556,0.945402
+analysis sample (292),bge-small-en-v1.5,1,stories vs didactic lesson of the same chapter,73,0.76479363,0.024116162,0.7234044,0.7688559,0.7963467,0.70269585,0.8146331
+analysis sample (292),bge-small-en-v1.5,2,stories within chapter (pairs),2628,0.9018901,0.03252052,0.8472128,0.9053695,0.94780207,0.7919598,0.9641507
+analysis sample (292),bge-small-en-v1.5,2,stories vs stories of other chapters (reference),15987,0.80161834,0.03424982,0.74313426,0.8033372,0.8534473,0.6646556,0.89779353
+analysis sample (292),bge-small-en-v1.5,2,stories vs didactic lesson of the same chapter,73,0.78361017,0.026808595,0.7361021,0.7860811,0.822736,0.7242912,0.8368779
+analysis sample (292),bge-small-en-v1.5,3,stories within chapter (pairs),2628,0.9102697,0.027473515,0.86324066,0.91188776,0.9498414,0.80199707,0.97023296
+analysis sample (292),bge-small-en-v1.5,3,stories vs stories of other chapters (reference),15987,0.8138045,0.03259577,0.75682557,0.81565136,0.8635041,0.6765903,0.9138855
+analysis sample (292),bge-small-en-v1.5,3,stories vs didactic lesson of the same chapter,73,0.81554604,0.022837562,0.7746745,0.81927586,0.8484711,0.7480122,0.8551074
+analysis sample (292),bge-small-en-v1.5,4,stories within chapter (pairs),2628,0.91832346,0.025768299,0.8725916,0.9197266,0.9561399,0.8291514,0.97106415
+analysis sample (292),bge-small-en-v1.5,4,stories vs stories of other chapters (reference),15987,0.8292814,0.03902747,0.7650408,0.83021057,0.89320225,0.66968966,0.945402
+analysis sample (292),bge-small-en-v1.5,4,stories vs didactic lesson of the same chapter,73,0.77375054,0.018657716,0.7440999,0.7728632,0.7994586,0.7229047,0.81056774
+all 312,bge-small-en-v1.5,1,stories within chapter (pairs),3003,0.90568936,0.030373825,0.8519822,0.9088124,0.9487022,0.8016931,0.97244906
+all 312,bge-small-en-v1.5,1,stories vs stories of other chapters (reference),18252,0.82849854,0.039971612,0.75998634,0.8302152,0.8925947,0.6646556,0.9454021
+all 312,bge-small-en-v1.5,1,stories vs didactic lesson of the same chapter,78,0.76491684,0.0248139,0.7204296,0.7687515,0.7969795,0.70269585,0.8151915
+all 312,bge-small-en-v1.5,2,stories within chapter (pairs),3003,0.9027586,0.032450493,0.84790593,0.9066555,0.94820476,0.7919598,0.96415085
+all 312,bge-small-en-v1.5,2,stories vs stories of other chapters (reference),18252,0.8021857,0.034112398,0.7437619,0.8042294,0.8535774,0.6646556,0.89779353
+all 312,bge-small-en-v1.5,2,stories vs didactic lesson of the same chapter,78,0.78441125,0.026181413,0.73713857,0.78690284,0.82209235,0.7242912,0.83687776
+all 312,bge-small-en-v1.5,3,stories within chapter (pairs),3003,0.91026586,0.027714426,0.8624954,0.9124098,0.9498111,0.80199707,0.97023296
+all 312,bge-small-en-v1.5,3,stories vs stories of other chapters (reference),18252,0.81411356,0.032533318,0.7569565,0.8161407,0.8634359,0.6765903,0.9138855
+all 312,bge-small-en-v1.5,3,stories vs didactic lesson of the same chapter,78,0.81500715,0.02273743,0.7747405,0.8192597,0.8479533,0.7480122,0.8551074
+all 312,bge-small-en-v1.5,4,stories within chapter (pairs),3003,0.9186326,0.025487226,0.8729174,0.91993105,0.95590425,0.8291514,0.97106415
+all 312,bge-small-en-v1.5,4,stories vs stories of other chapters (reference),18252,0.82936966,0.038711004,0.7657339,0.83030915,0.8926134,0.66968966,0.9454021
+all 312,bge-small-en-v1.5,4,stories vs didactic lesson of the same chapter,78,0.7745254,0.01844205,0.7446451,0.7747067,0.7993775,0.7229047,0.81056774

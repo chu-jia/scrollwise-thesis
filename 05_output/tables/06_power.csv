@@ -1,0 +1,4 @@
+"scenario","d","power_achieved_n","n_per_group_for_80pct"
+"SESOI 0.4 points with observed pooled SD",0.414383095097866,0.703808643898876,93
+"SESOI 0.4 points with planned SD 0.8",0.5,0.853352686035302,64
+"d = 0.2",0.2,0.225728256223623,394

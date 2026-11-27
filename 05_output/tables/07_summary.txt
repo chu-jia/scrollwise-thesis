@@ -1,0 +1,47 @@
+BAYES FACTORS (JZS, Cauchy prior on delta; Student t)
+FA: t = 1.20; BF10 (r=.707) = 0.341 (BF01 = 2.93); BF10 r=1: 0.254; r=1.414: 0.185; one-sided BF+0 (r=.707) = 0.596 (BF0+ = 1.68)
+PP: t = 1.85; BF10 (r=.707) = 0.845 (BF01 = 1.18); BF10 r=1: 0.650; r=1.414: 0.483; one-sided BF+0 (r=.707) = 1.624 (BF0+ = 0.62)
+ENJ: t = 1.75; BF10 (r=.707) = 0.716 (BF01 = 1.40); BF10 r=1: 0.548; r=1.414: 0.406; one-sided BF+0 (r=.707) = 1.364 (BF0+ = 0.73)
+INT: t = 1.22; BF10 (r=.707) = 0.352 (BF01 = 2.84); BF10 r=1: 0.262; r=1.414: 0.191; one-sided BF+0 (r=.707) = 0.619 (BF0+ = 1.62)
+TS: t = 1.36; BF10 (r=.707) = 0.412 (BF01 = 2.43); BF10 r=1: 0.309; r=1.414: 0.226; one-sided BF+0 (r=.707) = 0.744 (BF0+ = 1.34)
+ANCOVA: outcome ~ condition + ATI + age (narrative - didactic, adjusted)
+FA: adj. diff = 0.22 [-0.09, 0.53], t(143) = 1.40, p = .163; d(adj) = 0.23; ATI b = 0.21 (p = .013), age b = 0.016 (p = .034); R2 = 0.079; condition x covariate interactions F(2, 141) = 0.79, p = .457; cond x ATI b = -0.20 [-0.55, 0.15], cond x age b = 0.009 [-0.022, 0.040]; residuals Shapiro p = < .001; Breusch-Pagan (Koenker) = 0.21, p = .976; max Cook's D = 0.102 (7 cases > 4/n); HC3 p = .165
+PP: adj. diff = 0.43 [-0.03, 0.89], t(143) = 1.83, p = .069; d(adj) = 0.29; ATI b = 0.61 (p = < .001), age b = 0.004 (p = .694); R2 = 0.160; condition x covariate interactions F(2, 141) = 1.26, p = .287; cond x ATI b = 0.39 [-0.12, 0.91], cond x age b = 0.010 [-0.037, 0.056]; residuals Shapiro p = .009; Breusch-Pagan (Koenker) = 6.93, p = .074; max Cook's D = 0.077 (10 cases > 4/n); HC3 p = .070
+ENJ: adj. diff = 0.38 [-0.04, 0.80], t(143) = 1.79, p = .075; d(adj) = 0.28; ATI b = 0.57 (p = < .001), age b = 0.008 (p = .397); R2 = 0.170; condition x covariate interactions F(2, 141) = 0.27, p = .765; cond x ATI b = -0.11 [-0.58, 0.36], cond x age b = 0.013 [-0.029, 0.055]; residuals Shapiro p = < .001; Breusch-Pagan (Koenker) = 3.23, p = .358; max Cook's D = 0.140 (10 cases > 4/n); HC3 p = .074
+INT: adj. diff = 0.34 [-0.19, 0.88], t(143) = 1.27, p = .208; d(adj) = 0.19; ATI b = 0.75 (p = < .001), age b = 0.014 (p = .268); R2 = 0.167; condition x covariate interactions F(2, 141) = 0.97, p = .382; cond x ATI b = -0.07 [-0.67, 0.54], cond x age b = 0.038 [-0.016, 0.092]; residuals Shapiro p = .021; Breusch-Pagan (Koenker) = 1.38, p = .711; max Cook's D = 0.070 (6 cases > 4/n); HC3 p = .210
+TS: adj. diff = 0.30 [-0.12, 0.72], t(143) = 1.40, p = .163; d(adj) = 0.22; ATI b = 0.48 (p = < .001), age b = 0.011 (p = .281); R2 = 0.126; condition x covariate interactions F(2, 141) = 0.06, p = .942; cond x ATI b = -0.03 [-0.51, 0.44], cond x age b = 0.007 [-0.035, 0.049]; residuals Shapiro p = .002; Breusch-Pagan (Koenker) = 1.19, p = .755; max Cook's D = 0.057 (11 cases > 4/n); HC3 p = .170
+SECOND CODER (ScrollWise_second_coder_sheet_VV.xlsx): 78 of 80 chapters coded 0/1, 1 unresolved (?), 1 not coded; 5 element codes '?'
+Agreement before discussion (researcher vs second coder; only chapters/elements coded 0 or 1 by both):
+  chapter (all): n = 78, agreement = 87.2%, kappa = 0.74, PABAK = 0.74, AC1 = 0.75 (both 1: 40, both 0: 28, researcher 1/second 0: 9, researcher 0/second 1: 1)
+  chapter 1: n = 18, agreement = 77.8%, kappa = 0.54, PABAK = 0.56, AC1 = 0.58 (both 1: 5, both 0: 9, researcher 1/second 0: 3, researcher 0/second 1: 1)
+  chapter 2: n = 20, agreement = 70.0%, kappa = 0.18, PABAK = 0.40, AC1 = 0.56 (both 1: 13, both 0: 1, researcher 1/second 0: 6, researcher 0/second 1: 0)
+  chapter 3: n = 20, agreement = 100.0%, kappa = NA, PABAK = 1.00, AC1 = 1.00 (both 1: 20, both 0: 0, researcher 1/second 0: 0, researcher 0/second 1: 0)
+  chapter 4: n = 20, agreement = 100.0%, kappa = 1.00, PABAK = 1.00, AC1 = 1.00 (both 1: 2, both 0: 18, researcher 1/second 0: 0, researcher 0/second 1: 0)
+  element A: n = 79, agreement = 97.5%, kappa = -0.01, PABAK = 0.95, AC1 = 0.97 (both 1: 77, both 0: 0, researcher 1/second 0: 1, researcher 0/second 1: 1)
+  element B: n = 77, agreement = 94.8%, kappa = 0.00, PABAK = 0.90, AC1 = 0.95 (both 1: 73, both 0: 0, researcher 1/second 0: 4, researcher 0/second 1: 0)
+  element C: n = 79, agreement = 92.4%, kappa = 0.23, PABAK = 0.85, AC1 = 0.92 (both 1: 72, both 0: 1, researcher 1/second 0: 6, researcher 0/second 1: 0)
+  element D: n = 76, agreement = 96.1%, kappa = 0.91, PABAK = 0.92, AC1 = 0.93 (both 1: 47, both 0: 26, researcher 1/second 0: 2, researcher 0/second 1: 1)
+  element E: n = 19, agreement = 73.7%, kappa = 0.00, PABAK = 0.47, AC1 = 0.66 (both 1: 14, both 0: 0, researcher 1/second 0: 5, researcher 0/second 1: 0)
+REFERENCE ONLY (not a reliability estimate): agreement with the AI assessments made after the researcher's first coding
+researcher original vs Claude assessment (rules before the discussion): n = 312, agreement = 52.6%, kappa = 0.18
+researcher original vs ChatGPT assessment (rules before the discussion): n = 312, agreement = 62.2%, kappa = 0.34
+Claude vs ChatGPT assessments (rules before the discussion): n = 312, agreement = 63.5%, kappa = 0.08
+COMMENTS: 36 non-empty, 29 with content (13 narrative, 16 didactic); participants per code:
+  POS_GENERAL (Positive overall (useful, good, enjoyable, easy to use, interesting)): N 4, D 9, total 13
+  POS_LEARNING (Learned something / gained insight / eye-opening): N 3, D 2, total 5
+  POS_FIXED_ANSWERS (Liked selecting answers instead of typing): N 0, D 1, total 1
+  NEG_FIXED_ANSWERS (Pre-written reply options felt limiting; wanted to type own replies or questions): N 4, D 1, total 5
+  NEG_AI_STYLE (Wording recognised as AI-generated or generic): N 2, D 1, total 3
+  NEG_STORY_TONE (Story or tone felt childish, patronising, or the story format seemed unnecessary): N 1, D 1, total 2
+  NEG_BASIC (Content basic, already known, or not personal enough): N 0, D 3, total 3
+  NEG_PURPOSE (Doubts about the purpose or concept of the app): N 0, D 1, total 1
+  NEG_UNCLEAR (Session felt confusing): N 1, D 0, total 1
+  TECH (Technical problems (message tempo, server problem, having to redo a part)): N 1, D 2, total 3
+  STUDY_ADMIN (Study administration (stated duration, payment)): N 0, D 1, total 1
+  NONE (No content (no, none, nothing to add, thanks only)): N 3, D 4, total 7
+COMPREHENSION ITEMS (post hoc): KR-20 all = 0.42, narrative = 0.40, didactic = 0.38
+  inter-item correlations (phi): Q1-Q2 0.17; Q1-Q3 0.09; Q2-Q3 0.06; Q1-Q4 0.35; Q2-Q4 0.39; Q3-Q4 0.11
+  FA vs number correct (Spearman): all rho = 0.038 (p = 0.645), narrative rho = 0.072 (p = 0.545), didactic rho = 0.076 (p = 0.521)
+COMPREHENSION ITEM-LEVEL GLMM (post hoc): correct ~ condition + item + (1 | participant), 588 responses of 147 participants
+  narrative vs didactic: OR = 0.34 [0.19, 0.63], Wald p = 0.001; LRT chi2(1) = 12.47, p = 0.000
+  condition x item: LRT chi2(3) = 4.56, p = 0.207; participant SD = 1.07, singular = FALSE, converged

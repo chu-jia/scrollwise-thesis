@@ -1,0 +1,11 @@
+$coach     Ari  Mia
+condition          
+didactic    24   50
+narrative   20   53
+totals: {'Mia': 103, 'Ari': 44}
+chi2(1) = 0.44, p = 0.505
+
+analysed participants with history: 147 of 147
+coach records per participant: {2: 145, 3: 2}
+preset -> choice: n = 147, range 1.4-13.1 s, median 2.6 s
+last coach record before assignment: {True: 147}

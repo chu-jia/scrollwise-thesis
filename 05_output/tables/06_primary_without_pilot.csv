@@ -1,0 +1,2 @@
+"outcome","variable","n_narrative","mean_narrative","sd_narrative","n_didactic","mean_didactic","sd_didactic","mean_diff","diff_ci95_low","diff_ci95_high","welch_t","welch_df","welch_p","hedges_g","g_ci95_low","g_ci95_high","mwu_W","mwu_p"
+"Focused attention, without pilot","FA",69,3.40096618357488,0.971118400704074,69,3.31884057971015,0.926083154217346,0.0821256038647342,-0.237347917517197,0.401599125246665,0.508372820650783,135.69450008993,0.612017398985575,0.0860729536520005,-0.246085159757055,0.41791520092416,2492.5,0.63247769489933

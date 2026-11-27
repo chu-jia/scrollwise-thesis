@@ -1,0 +1,73 @@
+Post hoc, requested by V. Vallesi on 9 Nov 2026. Names Sam/Lily removed. Embeddings computed locally on 10 Nov 2026 (python 3.11.5, sentence-transformers 6.2.0, torch 2.15.0+cpu; cached).
+
+SEMANTIC similarity, sentence-transformers/all-MiniLM-L6-v2, analysis sample (292), n = 292 chapters
+Chapter 1: within-chapter pairs mean 0.825 (5-95% 0.734-0.900); other chapters 0.659; vs didactic lesson 0.531
+   same vs different genre: 0.830 vs 0.823 (diff +0.007, permutation p = 0.0006, Holm p = 0.0048)
+   same vs different role: 0.823 vs 0.826 (diff -0.003, permutation p = 0.0862, Holm p = 0.3448)
+   same vs different analogy: 0.839 vs 0.821 (diff +0.018, permutation p = 0.0001, Holm p = 0.0012)
+Chapter 2: within-chapter pairs mean 0.819 (5-95% 0.730-0.891); other chapters 0.611; vs didactic lesson 0.607
+   same vs different genre: 0.824 vs 0.818 (diff +0.006, permutation p = 0.0020, Holm p = 0.0140)
+   same vs different role: 0.817 vs 0.821 (diff -0.004, permutation p = 0.0297, Holm p = 0.1782)
+   same vs different analogy: 0.833 vs 0.816 (diff +0.017, permutation p = 0.0001, Holm p = 0.0012)
+Chapter 3: within-chapter pairs mean 0.831 (5-95% 0.744-0.908); other chapters 0.660; vs didactic lesson 0.577
+   same vs different genre: 0.835 vs 0.830 (diff +0.004, permutation p = 0.0307, Holm p = 0.1782)
+   same vs different role: 0.830 vs 0.832 (diff -0.002, permutation p = 0.2490, Holm p = 0.7469)
+   same vs different analogy: 0.848 vs 0.827 (diff +0.021, permutation p = 0.0001, Holm p = 0.0012)
+Chapter 4: within-chapter pairs mean 0.847 (5-95% 0.762-0.916); other chapters 0.668; vs didactic lesson 0.520
+   same vs different genre: 0.847 vs 0.847 (diff +0.000, permutation p = 0.9787, Holm p = 1.0000)
+   same vs different role: 0.847 vs 0.847 (diff -0.000, permutation p = 0.9296, Holm p = 1.0000)
+   same vs different analogy: 0.859 vs 0.844 (diff +0.015, permutation p = 0.0001, Holm p = 0.0012)
+
+SEMANTIC similarity, sentence-transformers/all-MiniLM-L6-v2, all 312, n = 312 chapters
+Chapter 1: within-chapter pairs mean 0.825 (5-95% 0.735-0.899); other chapters 0.658; vs didactic lesson 0.534
+   same vs different genre: 0.830 vs 0.823 (diff +0.007, permutation p = 0.0007, Holm p = 0.0049)
+   same vs different role: 0.823 vs 0.825 (diff -0.002, permutation p = 0.1125, Holm p = 0.4500)
+   same vs different analogy: 0.840 vs 0.821 (diff +0.019, permutation p = 0.0001, Holm p = 0.0012)
+Chapter 2: within-chapter pairs mean 0.822 (5-95% 0.733-0.893); other chapters 0.612; vs didactic lesson 0.608
+   same vs different genre: 0.828 vs 0.820 (diff +0.008, permutation p = 0.0002, Holm p = 0.0016)
+   same vs different role: 0.820 vs 0.822 (diff -0.002, permutation p = 0.0794, Holm p = 0.3970)
+   same vs different analogy: 0.836 vs 0.818 (diff +0.018, permutation p = 0.0001, Holm p = 0.0012)
+Chapter 3: within-chapter pairs mean 0.833 (5-95% 0.747-0.908); other chapters 0.660; vs didactic lesson 0.576
+   same vs different genre: 0.837 vs 0.831 (diff +0.005, permutation p = 0.0149, Holm p = 0.0894)
+   same vs different role: 0.832 vs 0.833 (diff -0.002, permutation p = 0.2590, Holm p = 0.7769)
+   same vs different analogy: 0.848 vs 0.829 (diff +0.019, permutation p = 0.0001, Holm p = 0.0012)
+Chapter 4: within-chapter pairs mean 0.847 (5-95% 0.762-0.916); other chapters 0.668; vs didactic lesson 0.521
+   same vs different genre: 0.847 vs 0.847 (diff -0.000, permutation p = 0.8024, Holm p = 1.0000)
+   same vs different role: 0.848 vs 0.847 (diff +0.000, permutation p = 0.7430, Holm p = 1.0000)
+   same vs different analogy: 0.858 vs 0.845 (diff +0.013, permutation p = 0.0001, Holm p = 0.0012)
+
+SEMANTIC similarity, BAAI/bge-small-en-v1.5, analysis sample (292), n = 292 chapters
+Chapter 1: within-chapter pairs mean 0.906 (5-95% 0.852-0.949); other chapters 0.828; vs didactic lesson 0.765
+   same vs different genre: 0.907 vs 0.906 (diff +0.002, permutation p = 0.1183, Holm p = 0.8280)
+   same vs different role: 0.905 vs 0.906 (diff -0.001, permutation p = 0.1838, Holm p = 0.9701)
+   same vs different analogy: 0.912 vs 0.905 (diff +0.007, permutation p = 0.0007, Holm p = 0.0063)
+Chapter 2: within-chapter pairs mean 0.902 (5-95% 0.847-0.948); other chapters 0.802; vs didactic lesson 0.784
+   same vs different genre: 0.903 vs 0.901 (diff +0.002, permutation p = 0.1617, Holm p = 0.9701)
+   same vs different role: 0.902 vs 0.902 (diff +0.001, permutation p = 0.4817, Holm p = 1.0000)
+   same vs different analogy: 0.909 vs 0.900 (diff +0.008, permutation p = 0.0004, Holm p = 0.0040)
+Chapter 3: within-chapter pairs mean 0.910 (5-95% 0.863-0.950); other chapters 0.814; vs didactic lesson 0.816
+   same vs different genre: 0.912 vs 0.910 (diff +0.003, permutation p = 0.0279, Holm p = 0.2232)
+   same vs different role: 0.910 vs 0.910 (diff -0.000, permutation p = 0.6317, Holm p = 1.0000)
+   same vs different analogy: 0.917 vs 0.908 (diff +0.009, permutation p = 0.0001, Holm p = 0.0012)
+Chapter 4: within-chapter pairs mean 0.918 (5-95% 0.873-0.956); other chapters 0.829; vs didactic lesson 0.774
+   same vs different genre: 0.919 vs 0.918 (diff +0.001, permutation p = 0.4325, Holm p = 1.0000)
+   same vs different role: 0.919 vs 0.918 (diff +0.001, permutation p = 0.3378, Holm p = 1.0000)
+   same vs different analogy: 0.924 vs 0.917 (diff +0.007, permutation p = 0.0002, Holm p = 0.0022)
+
+SEMANTIC similarity, BAAI/bge-small-en-v1.5, all 312, n = 312 chapters
+Chapter 1: within-chapter pairs mean 0.906 (5-95% 0.852-0.949); other chapters 0.828; vs didactic lesson 0.765
+   same vs different genre: 0.907 vs 0.905 (diff +0.002, permutation p = 0.1682, Holm p = 1.0000)
+   same vs different role: 0.905 vs 0.906 (diff -0.001, permutation p = 0.3106, Holm p = 1.0000)
+   same vs different analogy: 0.912 vs 0.904 (diff +0.008, permutation p = 0.0001, Holm p = 0.0012)
+Chapter 2: within-chapter pairs mean 0.903 (5-95% 0.848-0.948); other chapters 0.802; vs didactic lesson 0.784
+   same vs different genre: 0.904 vs 0.902 (diff +0.002, permutation p = 0.0937, Holm p = 0.6558)
+   same vs different role: 0.903 vs 0.903 (diff +0.001, permutation p = 0.5009, Holm p = 1.0000)
+   same vs different analogy: 0.909 vs 0.901 (diff +0.008, permutation p = 0.0002, Holm p = 0.0020)
+Chapter 3: within-chapter pairs mean 0.910 (5-95% 0.862-0.950); other chapters 0.814; vs didactic lesson 0.815
+   same vs different genre: 0.912 vs 0.910 (diff +0.003, permutation p = 0.0259, Holm p = 0.2072)
+   same vs different role: 0.910 vs 0.910 (diff -0.000, permutation p = 0.8705, Holm p = 1.0000)
+   same vs different analogy: 0.917 vs 0.909 (diff +0.008, permutation p = 0.0001, Holm p = 0.0012)
+Chapter 4: within-chapter pairs mean 0.919 (5-95% 0.873-0.956); other chapters 0.829; vs didactic lesson 0.775
+   same vs different genre: 0.919 vs 0.918 (diff +0.001, permutation p = 0.4057, Holm p = 1.0000)
+   same vs different role: 0.919 vs 0.918 (diff +0.001, permutation p = 0.2517, Holm p = 1.0000)
+   same vs different analogy: 0.924 vs 0.917 (diff +0.007, permutation p = 0.0002, Holm p = 0.0020)

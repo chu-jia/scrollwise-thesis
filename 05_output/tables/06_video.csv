@@ -1,0 +1,2 @@
+"comparison","x_narrative","n_narrative","pct_narrative","x_didactic","n_didactic","pct_didactic","diff_pct_points","diff_ci95_low","diff_ci95_high","chi2","chi2_p","min_expected","fisher_p","test_used","p"
+"clicked the optional video link",16,73,21.9178082191781,26,74,35.1351351351351,-13.2173269159571,-27.0871558735621,1.4016842347236,3.14572380599778,0.0761262184574685,20.8571428571429,0.100194708968123,"chi-square",0.0761262184574685

@@ -1,0 +1,2 @@
+"n_responses","n_participants","OR_narrative","OR_lo","OR_hi","p_wald","LRT_condition_chisq","LRT_condition_df","LRT_condition_p","LRT_interaction_chisq","LRT_interaction_df","LRT_interaction_p","sd_participant","singular","convergence"
+588,147,0.344445213247507,0.187702307533107,0.632078030837175,0.000579517249665826,12.4686988378661,1,0.000413828253330952,4.56108845576279,3,0.206905633042896,1.068617853849,FALSE,""

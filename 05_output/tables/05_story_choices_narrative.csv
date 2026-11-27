@@ -1,0 +1,15 @@
+"choice","value","n","pct"
+"protagonist","Lily",49,67.1232876712329
+"protagonist","Sam",24,32.8767123287671
+"genre","comedy",19,26.027397260274
+"genre","real_life",21,28.7671232876712
+"genre","sci_fi",16,21.9178082191781
+"genre","suspense",17,23.2876712328767
+"role","evidence_checker",24,32.8767123287671
+"role","explorer",28,38.3561643835616
+"role","problem_solver",21,28.7671232876712
+"analogy_domain","cooking",18,24.6575342465753
+"analogy_domain","machines",12,16.4383561643836
+"analogy_domain","nature",10,13.6986301369863
+"analogy_domain","routines",20,27.3972602739726
+"analogy_domain","sports",13,17.8082191780822
