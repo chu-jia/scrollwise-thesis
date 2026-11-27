@@ -1,0 +1,12 @@
+# Never commit personal data
+01_raw_data/
+03_derived_data/
+04_manual_coding/
+06_thesis/
+*.zip
+*.rds
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
