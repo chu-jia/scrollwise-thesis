@@ -1,0 +1,18 @@
+# Python 3.11.5  (text analyses and cross-check)
+# Pins recorded in the thesis (Appendix E). scikit-learn / pandas / numpy / openpyxl
+# were not version-pinned in the thesis; the versions below are the ones used.
+torch==2.15.0
+sentence-transformers==6.2.0
+scikit-learn
+pandas
+numpy
+openpyxl
+scipy
+# Local language model (not a pip package): Ollama model qwen2.5:7b, quantisation Q4_K_M.
+# Embedding models (downloaded automatically by sentence-transformers):
+#   all-MiniLM-L6-v2, bge-small-en-v1.5
+#
+# R pipeline (primary analysis): R 4.4.1, base R + readxl + writexl + lme4 (installed by the scripts).
+
+# Used by report_figures.py
+matplotlib
