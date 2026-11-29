@@ -7,7 +7,7 @@
 #   1. Comprehension by condition: per question (chi-square or Fisher),
 #      difference in proportions with Newcombe hybrid-score 95% CI,
 #      number of correct answers (Mann-Whitney U)
-#   2. Interval between display of each chapter/lesson and "Continue"
+#   2. Interval between the server time stamp at which each chapter/lesson was sent and "Continue"
 #      (words per minute), bootstrap CI of the difference of medians,
 #      Spearman correlation with the number of correct answers
 #   3. Clicks on the optional video (chapter 2)
@@ -75,7 +75,7 @@ mwu_row <- function(x, y, label) {
 comp <- do.call(rbind, lapply(1:4, function(q) binary_compare(d[[paste0("comp_q", q, "_correct")]], paste0("comprehension Q", q))))
 comp_total <- mwu_row(d$comp_total_correct[isN], d$comp_total_correct[isD], "number of correct answers (0-4)")
 
-# ---- 2. interval between display and "Continue" ----------------------------------
+# ---- 2. interval between sending and "Continue" -------------------------------------
 mc_dir <- file.path(tempdir(), "mobilecoach_06")
 unzip(file.path(RAW, "mobilecoach_analytics_export.zip"), files = "dialog-messages-list.csv", exdir = mc_dir)
 dlg <- read_mc(mc_dir, "dialog-messages-list.csv")
