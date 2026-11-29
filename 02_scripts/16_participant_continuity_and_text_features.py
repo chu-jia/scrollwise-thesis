@@ -1,19 +1,5 @@
-"""ScrollWise - 16 exploratory stimulus descriptions (NOT PREREGISTERED).
-
-Primary sample: 292 chapters of the 73 Narrative participants in the analysis sample.
-
-A. Continuity across a participant's four chapters (semantic, cached embeddings of script 11, names removed).
-   For every pair of chapters (c1, c2) with c1 != c2 (6 combinations), cosine similarity of
-   - the two chapters of the SAME participant, and
-   - chapters of DIFFERENT participants (same chapter combination).
-   Difference same - different, averaged over the 6 combinations. Permutation test: the participant labels
-   are shuffled independently within each chapter (10000 permutations), which breaks the link between a
-   participant's chapters but keeps the chapter structure. Also compared with different participants who made
-   the SAME three choices (genre, role, analogy) and protagonist, to see whether continuity goes beyond the choices.
-B. Basic text features of the stories and the fixed didactic lessons: words, sentences, words per sentence,
-   Flesch Reading Ease (syllables counted with a simple vowel-group rule; approximate), and the moving-average
-   type-token ratio (MATTR, window 50 words). Descriptive only.
-Run from the project folder:  python 02_scripts/16_participant_continuity_and_text_features.py
+"""Similarity of a participant's four chapters and basic text features of stories and lessons, descriptive.
+Run from the project folder: python 02_scripts/16_participant_continuity_and_text_features.py
 """
 import re, sys
 sys.path.insert(0, "02_scripts")
