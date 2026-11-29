@@ -1,11 +1,5 @@
-"""ScrollWise - 21 post hoc numbers on the pilot participants and on uniform lowest answers.
-
-(a) Focused attention (FA) of the pilot participants by condition (thesis Section 7.2 and Table D.13).
-(b) Participants who gave the lowest answer to all 16 rating items of the post-session questionnaire,
-    or to all but two of them, and the primary comparison without them (thesis Section 7.2).
-Welch t test, as in the primary analysis.
-Usage: python 02_scripts/21_pilot_and_straightlining.py   (run from the project folder)
-Writes 05_output/tables/21_pilot_and_straightlining.csv
+"""FA of the pilot participants, and the primary comparison without uniform lowest answers, post hoc.
+Run from the project folder: python 02_scripts/21_pilot_and_straightlining.py
 """
 import pandas as pd
 from scipy import stats
