@@ -2,7 +2,7 @@
 
 Exploratory analysis: can a model other than the
 generator (GPT-4o mini) tell from a chapter which genre, character arc (role) and analogy domain
-the participant chose? PRELIMINARY run with a local open-source model (Qwen2.5 via Ollama on this
+the participant chose? Run with a local open-source model (Qwen2.5 via Ollama on this
 computer; no text leaves the computer).
 
 VERSION 2, after version 1 (script 12) collapsed to one class (genre real_life 311/312,
