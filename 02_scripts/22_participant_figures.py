@@ -6,7 +6,7 @@ fig_comprehension.pdf share of correct answers per question by condition (thesis
 fig_reading.pdf       tokens per minute over the four texts by condition (Chapter 5)
 Boxes show median and quartiles, whiskers 1.5 IQR, white diamonds the mean, dots the participants.
 The progression rate is computed with the same rule as scripts 06 and 18 (tokens of the four texts divided
-by the time between display and the click on "Continue").
+by the time between the server time stamp at which each text was sent and the click on "Continue").
 Usage: python 02_scripts/22_participant_figures.py <project folder>
 Uses 03_derived_data/study_id_mc_id_map.csv (created by script 18).
 """
