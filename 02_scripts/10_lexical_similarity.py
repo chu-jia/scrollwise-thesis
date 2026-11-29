@@ -1,16 +1,5 @@
-"""ScrollWise - 10 lexical similarity of the generated chapters (NOT PREREGISTERED).
-
-Exploratory analysis requested by V. Vallesi (e-mail of 9 Nov 2026). LEXICAL measure: TF-IDF word
-overlap, cosine similarity (sublinear tf, English stop words). The SEMANTIC similarity is script 11.
-Names of the protagonist (Sam, Lily) are removed before vectorising.
-PRIMARY sample (from 12 Nov 2026): the 292 chapters of the 73 Narrative participants in the analysis
-sample (same sample as the completeness analyses); all 312 generated chapters reported for comparison.
-The TF-IDF vocabulary is fitted on the texts of the respective sample (+ the 4 didactic lessons).
-Per chapter (1-4): pairwise similarity of the stories; reference = stories of other chapters;
-similarity with the didactic lesson of the same chapter; same vs different choice (genre, role,
-analogy domain) with a permutation test (choice labels shuffled across participants, 10000
-permutations; pairs share stories and are not independent). Holm correction over the 12 tests.
-Run from the project folder:  python 02_scripts/10_lexical_similarity.py
+"""Lexical similarity (TF-IDF, cosine) of the story chapters, post hoc.
+Run from the project folder: python 02_scripts/10_lexical_similarity.py
 """
 import sys; sys.path.insert(0, "02_scripts")
 import pandas as pd
