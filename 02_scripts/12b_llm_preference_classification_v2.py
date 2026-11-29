@@ -1,35 +1,6 @@
-"""ScrollWise - 12b recognisability (prompt version 2) of the personalisation: LLM classification (NOT PREREGISTERED).
-
-Exploratory analysis: can a model other than the
-generator (GPT-4o mini) tell from a chapter which genre, character arc (role) and analogy domain
-the participant chose? Run with a local open-source model (Qwen2.5 via Ollama on this
-computer; no text leaves the computer).
-
-VERSION 2, after version 1 (script 12) collapsed to one class (genre real_life 311/312,
-role problem_solver 304/312). Changes, made WITHOUT looking at accuracy against the true labels:
-  - option definitions = the exact lines the generator (GPT-4o mini) received (film titles removed);
-  - the model is told that all chapters share the same plot points and phone-habit advice, so it
-    must decide from setting/tone, the arc of the main character and the one comparison only;
-  - for each dimension it first quotes short evidence, then gives the label;
-  - the order of the options is shuffled per chapter (fixed seed) against position bias;
-  - the answer is constrained by a JSON schema (Ollama structured output) to the option keys of each
-    dimension (a first attempt without it mixed up keys across dimensions and was stopped after 5 chapters);
-  - positive controls: 12 short constructed texts (03_derived_data/classifier_controls_chatgpt_20261109.json)
-    are classified first and reported.
-Step 1 (classification): each of the 312 chapters is classified once, temperature 0, fixed seed.
-  The options are given with the descriptions participants saw (film examples left out).
-  Results are cached in 05_output/tables/12_llm_classification_raw.csv (re-running continues).
-Step 2 (evaluation), per choice dimension:
-  - accuracy per chapter and pooled; chance = 1/k; majority-class baseline; Cohen's kappa
-  - pooled test: participant-level permutation (each participant's chosen label is kept for all
-    four chapters and shuffled across participants, 10000 permutations), because the four
-    chapters of a person are not independent; participant-level bootstrap 95% CI
-  - participant-level majority vote over the four chapters
-  - analysis sample (292 chapters) as sensitivity
-Step 3 (validation of the classifier): 40 random chapters are written to a blind sheet
-  (no true label, no model label) for human labelling; low accuracy may also reflect the classifier.
-Run from the project folder:  python 02_scripts/12_llm_preference_classification.py
-Environment: OLLAMA_MODEL (default qwen2.5:7b), OLLAMA_HOST (default http://127.0.0.1:11434)
+"""Classification of genre, character arc and analogy domain from the chapter text, prompt version 2, post hoc.
+Local model via Ollama (OLLAMA_MODEL, default qwen2.5:7b). Version 1 is script 12.
+Run from the project folder: python 02_scripts/12b_llm_preference_classification_v2.py
 """
 import os, sys, json, time, urllib.request
 import numpy as np, pandas as pd
