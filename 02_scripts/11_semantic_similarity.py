@@ -1,15 +1,5 @@
-"""ScrollWise - 11 semantic similarity of the generated chapters (NOT PREREGISTERED).
-
-Exploratory analysis requested by V. Vallesi (e-mail of 9 Nov 2026). Same comparisons as script 10,
-with sentence embeddings from open-source models run locally (no text is sent to an external API):
-  - sentence-transformers/all-MiniLM-L6-v2 (max 256 tokens)  - BAAI/bge-small-en-v1.5 (max 512 tokens)
-Names Sam/Lily removed; cosine similarity of normalised embeddings.
-Embeddings of all 312 chapters + 4 didactic lessons are computed once (10 Nov 2026, local run) and cached in
-05_output/tables/11_embeddings_<model>.npy (rows = 312 chapters in coding-sheet order, then lessons 1-4).
-If the cache exists the model is not loaded again (the embeddings do not depend on the sample).
-PRIMARY sample (from 12 Nov 2026): 292 chapters of the 73 Narrative participants in the analysis sample;
-all 312 reported for comparison. Permutation tests as in script 10, Holm over the 12 tests per model and sample.
-Run from the project folder:  python 02_scripts/11_semantic_similarity.py
+"""Semantic similarity of the story chapters with two local embedding models, post hoc.
+Embeddings are cached in 05_output/tables/11_embeddings_<model>.npy.
 """
 import os, sys; sys.path.insert(0, "02_scripts")
 import numpy as np, pandas as pd
