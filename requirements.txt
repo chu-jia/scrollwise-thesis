@@ -1,6 +1,6 @@
 # Python 3.11.5  (text analyses and cross-check)
-# Pins recorded in the thesis (Appendix E). scikit-learn / pandas / numpy / openpyxl
-# were not version-pinned in the thesis; the versions below are the ones used.
+# Only torch and sentence-transformers are pinned (versions recorded in the thesis, Appendix E).
+# The other packages were not version-pinned when the analyses were run.
 torch==2.15.0
 sentence-transformers==6.2.0
 scikit-learn
