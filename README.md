@@ -33,7 +33,7 @@ the 292 generated story chapters.
   matplotlib 3.8.0 on the same Windows 11 machine.
 - **Ollama** `qwen2.5:7b` (quantisation Q4_K_M) for the classifier; embedding
   models all-MiniLM-L6-v2 (max 256 tokens) and bge-small-en-v1.5 (max 512 tokens).
-- Seeds: 20261105, 20261106 and 20261107 (R scripts), 20261110 (permutation tests and classifier), 20261120 (mediation bootstrap, 5000 resamples).
+- Seeds: 20261105, 20261106 and 20261107 (R scripts), 20261110 (permutation tests and classifier), 20261112 (script 16), 20261120 (mediation bootstrap, 5000 resamples).
 
 The Python text analyses run after the R pipeline. All scripts read the private
 data folders (`01_raw_data/`, `03_derived_data/`, `04_manual_coding/`), which are
@@ -42,9 +42,13 @@ this repository alone. The outputs in `05_output/` are provided for inspection.
 With the private folders in place, the order is:
 
 ```bash
+python 02_scripts/09_make_discussion_sheet.py
+python 02_scripts/13_make_final_coding.py
 python 02_scripts/10_lexical_similarity.py
 python 02_scripts/11_semantic_similarity.py
 python 02_scripts/12b_llm_preference_classification_v2.py
+python 02_scripts/15_make_summary_workbook.py
+python 02_scripts/16_participant_continuity_and_text_features.py
 python 02_scripts/17_classifier_human_validation.py
 python 02_scripts/18_progression_sensitivity_mediation.py .
 python 02_scripts/19_wording_overlap.py
@@ -62,7 +66,13 @@ a study ID to app ID table without Prolific IDs, which it creates once from the
 identifiable key, so it still runs after that key has been deleted.
 
 Scripts 09 and 13 build the coding workbooks that some later scripts depend on, so
-run them in order. Script 12 is the initial classifier and sampling step; the
+run them in order. Scripts 06 and 08 read the final consensus coding that script 13
+writes, and script 13 needs the discussion sheet returned by the second coder, so the
+coding files were produced in this order: R scripts 01–07, script 09, discussion with
+the second coder, script 13, then R scripts 06–08 and the Python scripts. Script 14
+(R) lists the Narrative sessions that are not in the analysis sample, is run
+separately with `source("02_scripts/14_unmatched_narrative_sessions.R")` and must run
+before script 15. Script 12 is the initial classifier and sampling step; the
 revised classification is 12b.
 
 ## Data availability
@@ -84,7 +94,11 @@ story texts or the second coder's written comments:
 `14_unmatched_narrative_sessions.csv` (script 14) and the sheets "1 Sample" and
 "4 Coding changes" of `ScrollWise_stimulus_checks_summary_2026-11-12.xlsx`
 (script 15). Their summaries are reported in the thesis. In script 15 the five app
-codes are replaced by placeholders.
+codes are replaced by placeholders. The further outputs of script 12b
+(`12b_controls.csv`, `12b_llm_classification_summary.txt`,
+`12b_llm_classification_confusion.xlsx`) and of the initial classifier (script 12)
+are not included either. The accuracies and confusion matrices of 12b are in
+`12b_llm_classification_accuracy.csv` and in sheets 7–9 of the stimulus-checks workbook.
 
 The story texts are not included. `12b_llm_classification_raw_schema.csv` contains
 the classifier's raw answers, which include short cue phrases (a few words each)
