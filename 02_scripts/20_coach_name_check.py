@@ -1,11 +1,6 @@
-"""Coach name (Mia/Ari) by condition in the analysis sample, and timing of the choice
-relative to the preset value and to randomisation.
+"""Coach name (Mia/Ari) by condition and timing of the choice.
 Usage: python 02_scripts/20_coach_name_check.py <project folder>
-Writes 05_output/tables/20_coach_name_check.txt. Uses 03_derived_data/study_id_mc_id_map.csv (see script 18).
-
-Reproduces the statements in Chapter 3: every analysed participant has a recorded choice
-1-13 s after the preset value and before the assignment; 103 Mia, 44 Ari;
-chi2(1) = 0.44, p = .505 (no continuity correction, as for chat entry)."""
+"""
 import sys, io, os, zipfile
 import numpy as np
 import pandas as pd
