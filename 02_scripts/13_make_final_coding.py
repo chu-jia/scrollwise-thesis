@@ -1,17 +1,11 @@
-"""ScrollWise - 13 final coding of the key content after discussion with the second coder.
+"""ScrollWise - 13 final coding of the key content after the discussion with the second coder.
 
-Principle: where the second coder agreed with the researcher's proposal, the proposal is used;
-  where she did not agree, her decision is used. All other codes stay the researcher's original codes.
-  The 20 rows of the discussion sheet returned by V. Vallesi
-  (04_manual_coding/second_coding_discussion_sheet_VV.xlsx): 'yes' -> the proposed codes;
-  'no' -> her decision (S07 D, S10 A and B, S12 E, S36 C).
-  At her request, the two rules stated in her decisions are applied to all stories of the chapter,
-  which changes two further stories (C092 ch2 C as S36; C029 ch1 D, same wording as S07).
-  Readings clarified in rows where she agreed with the proposal are not extended to other stories.
-Two earlier, withdrawn versions also extended those readings (Appendix D of the thesis); they are not part of this repository.
-Input (unchanged):  04_manual_coding/story_key_content_coding_sheet - manual (v2).xlsx (original independent codes)
-Output:             04_manual_coding/story_key_content_coding_sheet - final consensus.xlsx
-Script 07 keeps reading the original file for agreement BEFORE discussion.
+Discussion sheet: where the second coder agreed, the proposed codes are used; otherwise her codes
+(S07 D, S10 A and B, S12 E, S36 C). Her two rules are applied to all stories of the chapter
+(C092 ch2 C, C029 ch1 D). All other codes are the original independent codes.
+Input:  04_manual_coding/story_key_content_coding_sheet - manual (v2).xlsx
+Output: 04_manual_coding/story_key_content_coding_sheet - final consensus.xlsx
+Script 07 uses the original codes for agreement before discussion.
 """
 import re, shutil
 import pandas as pd, openpyxl
@@ -62,7 +56,7 @@ for _, r in ds.iterrows():
             assert orig[idx[cid]][e] == "1" and v == "0", (sid, e)
             new[idx[cid]][e] = v
             log.append(dict(chapter_id=cid, element=e, source=f"discussion {sid}",
-                            status="decided with the second coder" if agree == "yes" else "decided by the second coder (she did not agree with the proposal)",
+                            status="proposal accepted" if agree == "yes" else "second coder's code",
                             second_coder_comment=r["Vanessa_comment"] if isinstance(r["Vanessa_comment"], str) else ""))
 
 # ---- 2. same case as a decision of the second coder ----------------------------------------------------
@@ -70,7 +64,7 @@ for cid, e, ref, why in SAME_CASE:
     assert new[idx[cid]][e] == "1"
     new[idx[cid]][e] = "0"
     log.append(dict(chapter_id=cid, element=e, source=f"same case as {ref}",
-                    status="same case as a decision of the second coder; her rule applied as she asked", second_coder_comment=why))
+                    status="rule applied to the chapter", second_coder_comment=why))
 
 lg = pd.DataFrame(log)
 lg.insert(1, "chapter", [int(st.chapter[idx[c]]) for c in lg.chapter_id])
@@ -100,9 +94,9 @@ for cid, g in lg.groupby("chapter_id"):
 wr = wb["rules"]
 for line in [None,
              "CODING AFTER DISCUSSION (12 Nov 2026, script 13 version 3). Codes were changed only where the second coder decided so "
-             "(discussion sheet returned 11 Nov 2026: 15 agreements, 4 different decisions: S07 D, S10 A, S12 E, S36 C; S11 coded later, all 1, same as the original codes).",
+             "(discussion sheet returned 11 Nov 2026: 15 agreements, 4 different decisions: S07 D, S10 A and B, S12 E, S36 C; S11 coded later, all 1, same as the original codes).",
              "Researcher's proposal used where the second coder agreed; her decision used where she did not agree; all other codes are the original codes. "
-             "As she asked, her rules were applied in the same way to the other stories: C092 (ch2 C, as S36) and C029 (ch1 D, as S07) set to 0.",
+             "Her two rules were applied to the other stories of the chapter: C092 (ch2 C, as S36) and C029 (ch1 D, as S07) set to 0.",
              "All other codes are the original independent codes. Agreement before discussion is computed from the original codes (file 'manual (v2)')."]:
     wr.append([line])
 wc = wb.create_sheet("changes"); wc.append(list(lg.columns))
