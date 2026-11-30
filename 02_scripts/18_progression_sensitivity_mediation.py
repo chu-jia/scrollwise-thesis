@@ -1,4 +1,4 @@
-# Post hoc analyses (13)-(15) added after external feedback on the complete draft (thesis Section "Statistical analysis"). Usage: python 18_progression_sensitivity_mediation.py <project folder>
+# Post hoc analyses (13)-(15), added later (thesis Section 4.7). Usage: python 18_progression_sensitivity_mediation.py <project folder>
 # Recomputes the interval-based progression rate from the MobileCoach export (same rule as 06_posthoc_and_report_numbers.R),
 # then runs the manipulation-check sensitivity analyses and the exploratory mediation (5,000 bootstrap resamples, seed 20261120).
 import sys, zipfile, io, re, os
@@ -18,7 +18,7 @@ z=zipfile.ZipFile(root+'/01_raw_data/mobilecoach_analytics_export.zip')
 dlg=pd.read_csv(io.BytesIO(z.read('dialog-messages-list.csv')),sep=';',dtype=str,keep_default_na=False)
 a=pd.read_csv(root+'/03_derived_data/scrollwise_analysis_data.csv')
 # study_id <-> MobileCoach ID without Prolific IDs. Created once from the identifiable key, so that the
-# script still runs after the key has been deleted as required by the ethics approval.
+# script still runs after the key has been deleted, as described in the ethics application.
 MAP=root+'/03_derived_data/study_id_mc_id_map.csv'
 if not os.path.exists(MAP):
     pd.read_csv(root+'/03_derived_data/KEY_prolific_to_study_id_DO_NOT_SHARE.csv',dtype=str)[['study_id','mc_id']].to_csv(MAP,index=False)
