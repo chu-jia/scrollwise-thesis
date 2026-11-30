@@ -1,8 +1,8 @@
 """ScrollWise - 22 participant-level figures of the thesis.
 
-fig_fa.pdf            focused attention by condition (Appendix D)
+fig_fa.pdf            focused attention by condition (Chapter 5)
 fig_secondary.pdf     personalisation, enjoyment, intention to use, transportation by condition (Appendix D)
-fig_comprehension.pdf share of correct answers per question by condition (thesis Section 5.4)
+fig_comprehension.pdf share of correct answers per question by condition (not shown in the thesis)
 fig_reading.pdf       tokens per minute over the four texts by condition (Chapter 5)
 Boxes show median and quartiles, whiskers 1.5 IQR, white diamonds the mean, dots the participants.
 The progression rate is computed with the same rule as scripts 06 and 18 (tokens of the four texts divided
